@@ -1,13 +1,18 @@
 name: Jekyll Build Verification
 on:
   workflow_dispatch:
+permissions:
+  contents: read
 jobs:
   build:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: ruby/setup-ruby@v1
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Ruby
+        uses: ruby/setup-ruby@v1
         with:
           ruby-version: '3.1'
           bundler-cache: true
-      - run: bundle exec jekyll build --baseurl /LJT-Homepage
+      - name: Build
+        run: bundle exec jekyll build --baseurl /LJT-Homepage
