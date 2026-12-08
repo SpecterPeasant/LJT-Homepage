@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a first-year Ph.D. candidate in the **HKUST NLP Group**. My Ph.D. research is in Computer Science at the Hong Kong University of Science and Technology (HKUST), and I am supervised by **Prof. Junxian He**, who also advised my undergraduate research at SJTU. I graduated from Shanghai Jiao Tong University (SJTU) in June 2024 with a B.Eng. (2020–2024).
+I am a first-year Ph.D. candidate in the **HKUST NLP Group**. My Ph.D. research is in Computer Science at the Hong Kong University of Science and Technology (HKUST), and I am supervised by **Prof. Junxian He**, who previously advised me during my undergraduate studies at SJTU. I graduated from Shanghai Jiao Tong University (SJTU) in June 2024 with a B.Eng. (2020–2024).
 
 My research focuses on **natural language processing (NLP)** and **machine learning (ML)**.
 
@@ -36,7 +36,7 @@ My research focuses on **natural language processing (NLP)** and **machine learn
 
 ## Publications
 
-A complete list is also available on the [publications page](/publications/). My Google Scholar profile is available [here](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate).
+A complete list is also available on the [publications page]({{ site.baseurl }}/publications/). My Google Scholar profile is available [here](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate).
 
 1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond**.  
    Junteng Liu, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He. *arXiv*, 2025. **First author.**
