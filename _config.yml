@@ -3,7 +3,8 @@
 # This config file is meant for settings that affect your whole blog, values
 # which you are expected to set up once and rarely need to edit after that.
 # For technical reasons, this file is *NOT* reloaded automatically when you use
-# 'jekyll serve'. If you change this file, please restart the server process.
+# `jekyll serve -l -H localhost`. If you change this file, please restart the
+# server process.
 
 # Basic Site Settings
 locale                   : "en-US"
@@ -12,73 +13,72 @@ title                    : "Junteng Liu | NLP and Machine Learning"
 title_separator          : "-"
 name                     : &name "Junteng Liu"
 description              : &description "Academic homepage of Junteng Liu, Ph.D. candidate in the HKUST NLP Group, researching natural language processing, machine learning, LLM reasoning and reinforcement learning, VLM hallucination, truthfulness, and interpretability."
-url                      : "https://specterpeasant.github.io" # the base hostname & protocol for your site
-baseurl                  : "/LJT-Homepage" # the subpath of your site, e.g. /blog
+url                      : https://specterpeasant.github.io # The base hostname & protocol for your site
+baseurl                  : "/LJT-Homepage" # The subpath of your site
 repository               : "SpecterPeasant/LJT-Homepage"
 
-# Site Author - The following control what appear as part of the author content on the side bar.
-#               If a field is blank the icon and link will not appear, otherwise it will be shown.
-#               Additional customization can be done by editing /_includes/author-profile.html
+# Site Author
 author:
   # Biographic information
   avatar           : "profile.png"
   name             : "Junteng Liu"
-  pronouns         : # example: "she/her"
+  pronouns         :
   bio              : "Ph.D. candidate, HKUST NLP Group. Research focuses on natural language processing and machine learning."
-  location         : # Not provided in memory
+  location         :
   employer         : "HKUST NLP Group"
-  uri              : # URL
+  uri              :
   email            : "jliugi@connect.ust.hk"
 
   # Academic websites
-  academia         : # URL
-  arxiv            : # URL
+  academia         :
+  arxiv            :
   googlescholar    : "https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate"
-  inspire-hep      : # URL
-  impactstory      : # URL
-  orcid            : # URL
-  semantic         : # URL
-  ssrn             : # URL
-  pubmed           : # URL
-  researchgate     : # URL
-  scopus           : # URL
-  zotero           : # URL
+  inspire-hep      :
+  impactstory      :
+  orcid            :
+  semantic         :
+  ssrn             :
+  pubmed           :
+  researchgate     :
+  scopus           :
+  zotero           :
 
   # Repositories and software development
-  bitbucket        : # Username
-  codepen          : # Username
-  dribbble         : # Username
+  bitbucket        :
+  codepen          :
+  dribbble         :
+  kaggle           :
+  stackoverflow    :
   github           : "Vicent0205"
-  kaggle           : # Username
-  stackoverflow    : # User number or user number and name
 
   # Social media
-  artstation       : # Username
-  bluesky          : # Username
-  facebook         : # Username
-  flickr           : # Username
-  goodreads        : # Username
-  google_plus      : # Username
-  keybase          : # Username
-  instagram        : # Username
-  lastfm           : # Username
-  linkedin         : # Username
-  mastodon         : # URL
-  medium           : # URL
-  pinterest        : # Username
-  soundcloud       : # Username
-  steam            : # Username
-  telegram         : # URL
-  tumblr           : # Username
-  twitter          : "junteng88716710" # X (Twitter) username
-  vine             : # Username
-  weibo            : # Username
-  wikipedia        : # Username
-  xing             : # Username
-  youtube          : # Username
-  zhihu            : # Username
+  artstation       :
+  bluesky          :
+  facebook         :
+  flickr           :
+  foursquare       :
+  goodreads        :
+  google_plus      :
+  keybase          :
+  instagram        :
+  lastfm           :
+  linkedin         :
+  mastodon         :
+  medium           :
+  pinterest        :
+  soundcloud       :
+  steam            :
+  telegram         :
+  tumblr           :
+  twitter          : "junteng88716710"
+  vine             :
+  weibo            :
+  wikipedia        :
+  xing             :
+  youtube          :
+  zhihu            :
 
-# Publication Category - The following the list of publication categories and their headings
+# Publication categories and headings
 publication_category:
   books:
     title: 'Books'
@@ -88,49 +88,44 @@ publication_category:
     title: 'Conference Papers'
 
 # Site Settings
-teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews
-breadcrumbs              : false # true, false (default)
+teaser                   :
+breadcrumbs              : false
 words_per_minute         : 160
 future                   : true
-read_more                : "disabled" # if enabled, adds "Read more" links to excerpts
-talkmap_link             : false      #change to true to add link to talkmap on talks page
+read_more                : "disabled"
+talkmap_link             : false
 comments:
-  provider               : # false (default), "disqus", "facebook", "discourse", "staticman", "custom"
+  provider               :
   disqus:
     shortname            :
   discourse:
-    server               : # https://meta.discourse.org/t/discourse_guide/
+    server               :
   facebook:
     app_id               :
-    num_posts            : # 5 (default)
-    colorscheme          : # "light" (default), "dark" (default)
+    num_posts            :
+    colorscheme          :
   staticman:
     allowedFields        : ['name', 'email', 'url', 'message']
-    branch               : "gh-pages" # "master", "gh-pages"
-    commitMessage        : "New comment." # 1000 (default) 3000 (custom)
-    filename             : "comment-{@timestamp}" # use "{year}-{month}-{day}-{slug}" for unique filenames
+    branch               : "gh-pages"
+    commitMessage        : "New comment."
+    filename             : "comment-{@timestamp}"
     format               : "iso8601"
     path                 : "_data/comments/{options.slug}"
     transforms:
-      date               : # e.g. "md5"
-      options:
-        format           : "iso8601"
-        type               : "date"
-    generatedFields:
-      date:
-        type               : "date"
+      email              : "md5"
+generatedFields:
+  date:
+    type: "date"
 
 atom_feed:
-  hide                   : false     # change to true to hide the RSS feed in the footer
-  path                   : # blank (default) uses feed.xml
+  hide                   : false
+  path                   :
 
-
-# SEO Related
+# SEO
 google_site_verification :
-bing_site_verification   :
-alexa_site_verification  :
+bing_site_verification    :
+alexa_site_verification   :
 yandex_site_verification :
-
 
 # Social Sharing
 twitter:
@@ -140,18 +135,17 @@ facebook:
   app_id                 :
   publisher              :
 og_image                 : og-image.png
-  description            : # Social media default site description
-# For specifying social profiles
-# - https://developers.google.com/structured-data/customize/social-profiles
+og_description           :
 social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
-
+  type                   : Person
+  name                   : Junteng Liu
+  links                  :
+    - https://github.com/Vicent0205
+    - https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate
 
 # Analytics
 analytics:
-  provider               :  "false" # false (default), "google", "google-universal", "google-analytics-4", "custom"
+  provider               : "false"
   google:
     tracking_id          :
 
@@ -184,15 +178,13 @@ keep_files:
 encoding: "utf-8"
 markdown_ext: "markdown,mkdown,mkdn,mkd,md"
 
-
-# Conversion
+# Markdown Processing
 markdown: kramdown
 highlighter: rouge
 lsi: false
 excerpt_separator: "\n\n"
 incremental: false
 
-# Markdown Processing
 kramdown:
   input: GFM
   hard_wrap: false
@@ -203,8 +195,7 @@ kramdown:
   smart_quotes: lsquo,rsquo,ldquo,rdquo
   enable_coderay: false
 
-
-# These settings control the types of collections used by the template
+# Collections
 collections:
   teaching:
     output: true
@@ -219,10 +210,8 @@ collections:
     output: true
     permalink: /:collection/:path/
 
-
-# These settings control how pages and collections are included in the site
+# Defaults
 defaults:
-  # _posts
   - scope:
       path: ""
       type: posts
@@ -233,14 +222,12 @@ defaults:
       comments: true
       share: true
       related: true
-  # _pages
   - scope:
       path: ""
       type: pages
     values:
       layout: single
       author_profile: true
-  # _teaching
   - scope:
       path: ""
       type: teaching
@@ -249,7 +236,6 @@ defaults:
       author_profile: true
       share: true
       comments: true
-  # _publications
   - scope:
       path: ""
       type: publications
@@ -258,7 +244,6 @@ defaults:
       author_profile: true
       share: true
       comments: true
-  # _portfolio
   - scope:
       path: ""
       type: portfolio
@@ -266,7 +251,6 @@ defaults:
       layout: single
       author_profile: true
       comment: true
-  # _talks
   - scope:
       path: ""
       type: talks
@@ -274,18 +258,14 @@ defaults:
       layout: talk
       author_profile: true
 
-
 # Sass/SCSS
 sass:
   sass_dir: _sass
-  style: compressed # http://sass-lang.com/documentation/file.SASS_REFERENCE.html#output_style
-
+  style: compressed
 
 # Outputting
 permalink: /:categories/:title/
-# paginate: 5 # amount of posts to show
-# paginate_path: /page:num/
-timezone: Etc/UTC # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: Etc/UTC
 
 # Plugins
 plugins:
@@ -296,40 +276,14 @@ plugins:
   - jekyll-redirect-from
   - jemoji
 
-# Mimic GitHub Pages with --safe
 whitelist:
   - jekyll-feed
   - jekyll-gist
   - jekyll-paginate
-  - jekyll-archives
+  - jekyll-sitemap
+  - jekyll-redirect-from
   - jemoji
 
-# Archives
-#  Type
-#  - GitHub Pages compatible archive pages built with Liquid ~> type: liquid (default)
-#  - Jekyll Archives plugin archive pages ~> type: Jekyll (see https://github.com/jekyll/jekyll-archives)
-#  Path (examples)
-#  - Archive page should exist at path when using a post or collection is displayed.
-#  Ex: https://github.com/jekyll/jekyllman/metatree/master/archive.html
-#  - the #_posts directory and the tags are usually generated at build-time.
-#  - jekyll-archives:
-#      enabled: true
-#      layout: archive
-#      permalinks:
-#        year: /:year/
-#        month: /:month/
-#        day: /:day/
-#        tag: /tag/:tag/
-#        category: /category/:category/
-#        limit: [3, 5, 10]
-#        sort:
-#          tag: title
-#          category: title
-#  # site_map: /sitemap.xml
-
-
-# HTML Compression
-# - http://jch.penibelst.de/
 compress_html:
   clippings: all
   comments: ["<!-- ", " -->"]
